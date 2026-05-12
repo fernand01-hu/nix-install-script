@@ -43,4 +43,4 @@ rm -f configuration.nix
 echo "--- 7. The Final Install ---"
 # Using --no-channel-copy to avoid the "Operation not permitted" bug
 # Using --root /mnt to explicitly tell it where the drive is
-nixos-install --root /mnt --no-channel-copy --flake .#aesthetic:
+nixos-install --root /mnt --no-channel-copy --flake .#aesthetic
